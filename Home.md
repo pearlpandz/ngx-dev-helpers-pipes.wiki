@@ -12,10 +12,20 @@
 npm i @ngx-dev-helpers/pipes
 ```
 
+## Import in module
 
-## List of pipes with documentation
-1. [Array to String Transform Pipe (toString)](./readme/toString.md)
-2. [Sort Array (sortBy)](./readme/sortBy.md)
+```typescript
+import { PipesModule } from '@ngx-dev-helpers/pipes';
+
+@NgModule({
+  imports: [ PipesModule ]
+})
+export class AppModule { }
+```
+
+
+## List of pipes
+1. [Array Pipes](https://github.com/pearlpandz/ngx-dev-helpers-pipes/wiki/Array-Pipes)
 
 
 ## Instruction for Contribution 🤝
