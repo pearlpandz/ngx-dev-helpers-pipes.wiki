@@ -26,6 +26,7 @@ export class AppModule { }
 
 ## List of pipes
 1. [Array Pipes](https://github.com/pearlpandz/ngx-dev-helpers-pipes/wiki/Array-Pipes)
+2. [String Pipes](https://github.com/pearlpandz/ngx-dev-helpers-pipes/wiki/String-Pipes)
 
 
 ## Instruction for Contribution 🤝
